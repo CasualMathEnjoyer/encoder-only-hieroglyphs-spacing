@@ -1,0 +1,14 @@
+name: hier_keras2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - "tensorflow==2.15.0"
+    - "numpy>=1.23.5,<2"
+    - streamlit
+    - pandas
+    - matplotlib
+    - scikit-learn

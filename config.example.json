@@ -1,0 +1,14 @@
+{
+  "MODEL_ROOT": "/path/to/your/Transformer_encoder_only",
+  "MODEL_NAME": "t2b_emb64_ff128_h16",
+  "embed_dim": 64,
+  "num_heads": 16,
+  "ff_dim": 128,
+  "maxlen": 128,
+  "step": 64,
+  "batch_size": 128,
+  "epochs": 0,
+  "repeat": 0,
+  "optimizer": "adam",
+  "loss_function": "binary_crossentropy"
+}
